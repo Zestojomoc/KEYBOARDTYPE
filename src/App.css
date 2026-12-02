@@ -316,9 +316,9 @@
 .summary-panel {
   margin-top: 18px;
   padding: 16px 18px;
-  background: rgba(234, 179, 8, 0.12);
-  color: #fef3c7;
-  border: 1px solid rgba(234, 179, 8, 0.55);
+  background: rgba(34, 197, 94, 0.12);
+  color: #dcfce7;
+  border: 1px solid rgba(34, 197, 94, 0.55);
   border-radius: 16px;
 }
 
@@ -331,7 +331,7 @@
 }
 
 .summary-header {
-  color: #fde047;
+  color: #86efac;
   margin-bottom: 14px;
 }
 
@@ -352,22 +352,12 @@
   padding: 12px 14px;
 }
 
-.summary-correct {
-  background: rgba(234, 179, 8, 0.16);
-  border-color: rgba(234, 179, 8, 0.42);
-  color: #fef08a;
-}
-
-.summary-speed {
-  background: rgba(234, 179, 8, 0.16);
-  border-color: rgba(234, 179, 8, 0.42);
-  color: #fef08a;
-}
-
+.summary-correct,
+.summary-speed,
 .summary-characters {
-  background: rgba(234, 179, 8, 0.16);
-  border-color: rgba(234, 179, 8, 0.42);
-  color: #fef08a;
+  background: rgba(34, 197, 94, 0.16);
+  border-color: rgba(34, 197, 94, 0.42);
+  color: #bbf7d0;
 }
 
 .summary-grid .summary-metric span {
